@@ -140,3 +140,12 @@ entities:
         type: bitfield
         optional: true
         name: fault_code_2
+    - entity: switch
+    name: Frost protection
+    icon: "mdi:snowflake-thermometer"
+    category: config
+    dps:
+      - id: 103
+        type: boolean
+        name: switch
+        optional: true
